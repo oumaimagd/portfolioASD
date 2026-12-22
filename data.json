@@ -1,64 +1,204 @@
 {
   "profile": {
     "name": "Guediri Oumayma",
-    "intro": "Développeur passionné par le web, l'automatisation et les technologies innovantes. Je conçois des expériences numériques modernes et utiles.",
-    "about": "J'aime transformer des idées en expériences web modernes, accessibles et efficaces. Je m'intéresse aussi à l'automatisation, à l'administration des systèmes et à la création d'outils qui simplifient le quotidien.",
-    "contactText": "Une idée, une collaboration ou un projet à construire ? Contacte-moi et donnons vie à ton prochain projet.",
-    "email": "oumaimagdiri98@gmail.com"
+    "intro": "Passionnée par l'administration systèmes et réseaux, le DevOps, le Cloud Computing et l'automatisation des infrastructures informatiques.",
+    "about": "Titulaire d'un mastère professionnel en Administration des Systèmes, Sécurité et Cloud Computing, je suis actuellement en formation Administratrice Système DevOps. Mes projets académiques et pratiques m'ont permis de développer des compétences en administration Linux et Windows, virtualisation, conteneurisation, automatisation CI/CD et supervision.",
+    "contactText": "Actuellement à la recherche d'un stage conventionné en administration systèmes et réseaux ou DevOps en Île-de-France. Je suis ouverte aux nouvelles opportunités professionnelles.",
+    "email": "oumaimagdiri98@gmail.com",
+    "translations": {
+      "en": {
+        "intro": "Passionate about systems and network administration, DevOps, cloud computing and IT infrastructure automation.",
+        "about": "I hold a professional master's degree in Systems Administration, Security and Cloud Computing. I am currently training as a DevOps System Administrator. My academic and practical projects have allowed me to develop skills in Linux, Windows, virtualization, containerization, CI/CD automation and infrastructure monitoring.",
+        "contactText": "Currently looking for an internship in systems administration, networking or DevOps in the Paris region. I am open to new professional opportunities."
+      }
+    }
   },
+
   "skills": [
-    { "name": "HTML & CSS", "level": 95 },
-    { "name": "JavaScript", "level": 82 },
-    { "name": "Python", "level": 78 },
+    { "name": "Linux", "level": 85 },
+    { "name": "Windows Server", "level": 80 },
     { "name": "Ansible", "level": 75 },
     { "name": "Jinja2", "level": 70 },
-    { "name": "linux", "level": 85 },
-   { "name": "VMware", "level": 85 },
-   { "name": "Microsoft Azure", "level": 70 },
-   { "name": "kubernetes", "level": 80 }
+    { "name": "Python", "level": 78 },
+    { "name": "VMware ESXi", "level": 85 },
+    { "name": "Docker", "level": 80 },
+    { "name": "Kubernetes", "level": 80 },
+    { "name": "Jenkins", "level": 75 },
+    { "name": "Microsoft Azure", "level": 70 },
+    { "name": "TCP/IP & VLAN", "level": 85 },
+    { "name": "Prometheus & Grafana", "level": 75 },
+    { "name": "Git & GitHub", "level": 80 },
+    { "name": "HTML & CSS", "level": 95 },
+    { "name": "JavaScript", "level": 82 }
   ],
+
   "projects": [
     {
-      "title": "Site vitrine futuriste",
-      "description": "Un site responsive au design néon, pensé pour présenter une marque ou une activité créative.",
-      "technologies": ["HTML", "CSS", "JavaScript"],
-      "symbol": "WEB",
-      "link": "https://github.com/"
-    },
-    {
-      "title": "Dashboard système",
-      "description": "Une interface de supervision synthétique pour visualiser des informations et indicateurs système.",
-      "technologies": ["HTML", "CSS", "UI"],
-      "symbol": "SYS",
-      "link": "https://github.com/"
-    },
-    {
-      "title": "Générateur Ansible",
-      "description": "Un projet d'automatisation qui utilise Python et Jinja2 pour générer des playbooks Ansible à partir de données.",
-      "technologies": ["Python", "Ansible", "Jinja2"],
-      "symbol": "AUT",
-      "link": "https://github.com/"
-    },
-     {
       "title": "Infrastructure virtualisée VMware",
       "description": "Mise en place d'une infrastructure virtualisée composée de trois hôtes ESXi, administrés avec vCenter et utilisant vSAN pour le stockage distribué.",
       "technologies": ["VMware", "ESXi", "vCenter", "vSAN"],
       "symbol": "VM",
-      "link": "https://github.com/"
+      "link": "https://github.com/",
+      "translations": {
+        "en": {
+          "title": "VMware virtual infrastructure",
+          "description": "Deployment of a virtual infrastructure with three ESXi hosts managed by vCenter and using vSAN distributed storage."
+        }
+      }
     },
-      {
+
+    {
+      "title": "Déploiement d'un cluster Kubernetes",
+      "description": "Installation et configuration d'un cluster Kubernetes composé d'un nœud master et de deux workers pour orchestrer des applications conteneurisées.",
+      "technologies": ["Kubernetes", "Docker", "Linux"],
+      "symbol": "K8S",
+      "link": "https://github.com/",
+      "translations": {
+        "en": {
+          "title": "Kubernetes cluster deployment",
+          "description": "Installation of a Kubernetes cluster with one control-plane node and two workers for container orchestration."
+        }
+      }
+    },
+
+    {
+      "title": "Pipeline CI/CD avec Jenkins",
+      "description": "Automatisation de l'intégration et du déploiement des applications avec Jenkins, GitHub et Docker Hub.",
+      "technologies": ["Jenkins", "Docker", "GitHub", "CI/CD"],
+      "symbol": "CI/CD",
+      "link": "https://github.com/",
+      "translations": {
+        "en": {
+          "title": "Jenkins CI/CD pipeline",
+          "description": "Automated application integration and deployment using Jenkins, GitHub and Docker Hub."
+        }
+      }
+    },
+
+    {
+      "title": "Supervision des infrastructures",
+      "description": "Collecte et visualisation des métriques système avec Prometheus et Grafana dans le cadre de mon projet de fin d'études.",
+      "technologies": ["Prometheus", "Grafana", "Linux"],
+      "symbol": "MON",
+      "link": "https://github.com/",
+      "translations": {
+        "en": {
+          "title": "Infrastructure monitoring",
+          "description": "Collection and visualization of infrastructure metrics with Prometheus and Grafana during my graduation project."
+        }
+      }
+    },
+
+    {
+      "title": "Déploiement du portfolio avec Ansible",
+      "description": "Déploiement automatique d'un portfolio hébergé sur GitHub sur deux serveurs web Linux avec Ansible, Nginx et des templates Jinja2.",
+      "technologies": ["Ansible", "Nginx", "Git", "Jinja2", "Linux"],
+      "symbol": "IAC",
+      "link": "https://github.com/",
+      "translations": {
+        "en": {
+          "title": "Ansible portfolio deployment",
+          "description": "Automated deployment of a GitHub portfolio on two Linux web servers using Ansible, Nginx and Jinja2 templates."
+        }
+      }
+    },
+
+    {
+      "title": "Automatisation des serveurs web",
+      "description": "Installation et configuration automatisées des services Apache et Nginx, gestion des utilisateurs et des fichiers avec Ansible.",
+      "technologies": ["Ansible", "Apache", "Nginx", "YAML"],
+      "symbol": "ANS",
+      "link": "https://github.com/",
+      "translations": {
+        "en": {
+          "title": "Web server automation",
+          "description": "Automated installation and configuration of Apache and Nginx, including user and file management with Ansible."
+        }
+      }
+    },
+
+    {
       "title": "Administration Linux avec SSH et SCP",
-      "description": "Administration sécurisée d'un serveur Linux à distance, configuration de l'authentification par clé SSH, gestion des utilisateurs, des groupes, des permissions et sauvegarde des fichiers avec SCP.",
+      "description": "Administration sécurisée d'un serveur Linux à distance, authentification par clé SSH, gestion des utilisateurs, des permissions et sauvegarde des fichiers.",
       "technologies": ["Linux", "SSH", "SCP", "Bash"],
       "symbol": "SSH",
-      "link": "https://github.com/"
+      "link": "https://github.com/",
+      "translations": {
+        "en": {
+          "title": "Linux administration with SSH and SCP",
+          "description": "Secure remote Linux administration, SSH key authentication, user management, permissions and file backups."
+        }
+      }
     },
-     {
+
+    {
       "title": "Configuration et segmentation réseau",
-      "description": "Conception d'une infrastructure réseau avec configuration des VLAN, des trunks, du routage inter-VLAN et du routage statique.",
+      "description": "Configuration des VLAN, des trunks, du routage inter-VLAN et du routage statique avec Cisco Packet Tracer.",
       "technologies": ["Cisco", "VLAN", "TCP/IP", "Packet Tracer"],
       "symbol": "NET",
-      "link": "https://github.com/"
+      "link": "https://github.com/",
+      "translations": {
+        "en": {
+          "title": "Network configuration and segmentation",
+          "description": "Configuration of VLANs, trunks, inter-VLAN routing and static routing using Cisco Packet Tracer."
+        }
+      }
+    },
+
+    {
+      "title": "Supervision réseau avec Nagios",
+      "description": "Supervision des équipements réseau et des services informatiques dans un environnement hospitalier.",
+      "technologies": ["Nagios", "SNMP", "GNS3", "Linux"],
+      "symbol": "NMS",
+      "link": "https://github.com/",
+      "translations": {
+        "en": {
+          "title": "Network monitoring with Nagios",
+          "description": "Monitoring network devices and IT services in a hospital environment."
+        }
+      }
+    },
+
+    {
+      "title": "Générateur de playbooks Ansible",
+      "description": "Génération automatique de playbooks Ansible à partir de variables YAML en utilisant Python et Jinja2.",
+      "technologies": ["Python", "Ansible", "Jinja2", "YAML"],
+      "symbol": "AUT",
+      "link": "https://github.com/",
+      "translations": {
+        "en": {
+          "title": "Ansible playbook generator",
+          "description": "Automatic generation of Ansible playbooks from YAML variables using Python and Jinja2."
+        }
+      }
+    },
+
+    {
+      "title": "Dashboard système",
+      "description": "Interface de supervision permettant de visualiser les informations et les indicateurs système.",
+      "technologies": ["HTML", "CSS", "JavaScript"],
+      "symbol": "SYS",
+      "link": "https://github.com/",
+      "translations": {
+        "en": {
+          "title": "System dashboard",
+          "description": "A monitoring interface for visualizing system information and metrics."
+        }
+      }
+    },
+
+    {
+      "title": "Site vitrine futuriste",
+      "description": "Création d'un site web moderne et responsive au design interactif.",
+      "technologies": ["HTML", "CSS", "JavaScript"],
+      "symbol": "WEB",
+      "link": "https://github.com/",
+      "translations": {
+        "en": {
+          "title": "Futuristic showcase website",
+          "description": "Creation of a modern responsive website with an interactive design."
+        }
+      }
     }
   ]
 }
