@@ -14,7 +14,8 @@
     { "name": "Jinja2", "level": 70 },
     { "name": "linux", "level": 85 },
    { "name": "VMware", "level": 85 },
-   { "name": "Microsoft Azure", "level": 70 }
+   { "name": "Microsoft Azure", "level": 70 },
+   { "name": "kubernetes", "level": 80 }
   ],
   "projects": [
     {
