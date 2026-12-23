@@ -178,7 +178,6 @@
 
     </section>
 
-
     <section class="about-panel section" id="apropos">
 
       <div class="about-text">
@@ -214,6 +213,7 @@
       </div>
 
     </section>
+
     <section class="projects-section section" id="projets">
 
       <div class="section-heading">
@@ -279,6 +279,9 @@
     </section>
 
     <div class="contact-forms section">
+
+      <!-- FORMULAIRE EMAIL : WEB3FORMS -->
+
       <section class="form-panel">
 
         <h3 data-i18n="emailForm">
@@ -290,16 +293,24 @@
         </p>
 
         <form action="https://api.web3forms.com/submit" method="POST">
-          <input type="hidden" name="access_key" value="2afe2b74-e989-48cf-ab0a-5b4076277244">
+
+          <input type="hidden"
+                 name="access_key"
+                 value="2afe2b74-e989-48cf-ab0a-5b4076277244">
+
           <input type="text" name="name" required>
+
           <input type="email" name="email" required>
+
           <textarea name="message" required></textarea>
+
           <button type="submit">Submit</button>
+
         </form>
 
       </section>
 
-      
+      <!-- FORMULAIRE SMS : API VERCEL + TEXTBELT -->
 
       <section class="form-panel">
 
@@ -307,16 +318,7 @@
           ☏ Envoyer un SMS
         </h3>
 
-        <form action="https://api.web3forms.com/submit"
-              method="POST">
-
-          <input type="hidden"
-                 name="access_key"
-                 value="2afe2b74-e989-48cf-ab0a-5b4076277244">
-
-          <input type="hidden"
-                 name="subject"
-                 value="Portfolio SMS">
+        <form action="/api/sms" method="POST">
 
           <label>
             <span data-i18n="name">Nom</span>
