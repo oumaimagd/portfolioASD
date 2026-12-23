@@ -1,15 +1,16 @@
 {
   "profile": {
     "name": "Guediri Oumayma",
-    "intro": "Passionnée par l'administration systèmes et réseaux, le DevOps, le Cloud Computing et l'automatisation des infrastructures informatiques.",
-    "about": "Titulaire d'un mastère professionnel en Administration des Systèmes, Sécurité et Cloud Computing, je suis actuellement en formation Administratrice Système DevOps. Mes projets académiques et pratiques m'ont permis de développer des compétences en administration Linux et Windows, virtualisation, conteneurisation, automatisation CI/CD et supervision.",
-    "contactText": "Actuellement à la recherche d'un stage conventionné en administration systèmes et réseaux ou DevOps en Île-de-France. Je suis ouverte aux nouvelles opportunités professionnelles.",
+    "intro": "Administratrice systèmes et réseaux, spécialisée en Cloud Computing et orientée DevOps. Passionnée par la virtualisation, l'automatisation et les technologies innovantes.",
+    "about": "Titulaire d'un mastère en Administration des Systèmes, Sécurité et Cloud Computing et d'un BTS Réseaux et Systèmes Informatiques. J'ai développé mes compétences en administration Linux et Windows, virtualisation, conteneurisation, automatisation et supervision des infrastructures. Mes expériences chez Poly-Tech Sfax, à l'Hôpital Hedi Chaker et chez Tunisie Telecom m'ont permis de réaliser différents projets informatiques. J'ai également suivi une formation Front-End React JS chez GoMyCode et obtenu des certifications et formations en CCNA Routing and Switching, Azure Fundamentals et Cloud Security Alliance CCSK v4.1.",
+    "contactText": "Une idée, une collaboration ou un projet à construire ? Échangeons autour des systèmes, des réseaux, du Cloud Computing et du DevOps.",
     "email": "oumaimagdiri98@gmail.com",
+
     "translations": {
       "en": {
-        "intro": "Passionate about systems and network administration, DevOps, cloud computing and IT infrastructure automation.",
-        "about": "I hold a professional master's degree in Systems Administration, Security and Cloud Computing. I am currently training as a DevOps System Administrator. My academic and practical projects have allowed me to develop skills in Linux, Windows, virtualization, containerization, CI/CD automation and infrastructure monitoring.",
-        "contactText": "Currently looking for an internship in systems administration, networking or DevOps in the Paris region. I am open to new professional opportunities."
+        "intro": "Systems and network administrator specializing in Cloud Computing and focused on DevOps. Passionate about virtualization, automation and innovative technologies.",
+        "about": "I hold a master's degree in Systems Administration, Security and Cloud Computing and an advanced technician diploma in Computer Networks and Systems. I developed skills in Linux and Windows administration, virtualization, containerization, automation and infrastructure monitoring. My experience at Poly-Tech Sfax, Hedi Chaker Hospital and Tunisie Telecom allowed me to work on various IT projects. I also completed Front-End React JS training at GoMyCode and certifications and training in CCNA Routing and Switching, Azure Fundamentals and Cloud Security Alliance CCSK v4.1.",
+        "contactText": "An idea, a collaboration or a project to build? Let's connect and discuss systems, networking, Cloud Computing and DevOps."
       }
     }
   },
@@ -28,21 +29,21 @@
     { "name": "TCP/IP & VLAN", "level": 85 },
     { "name": "Prometheus & Grafana", "level": 75 },
     { "name": "Git & GitHub", "level": 80 },
-    { "name": "HTML & CSS", "level": 95 },
-    { "name": "JavaScript", "level": 82 }
+    { "name": "HTML & CSS", "level": 95 }
   ],
 
   "projects": [
+
     {
       "title": "Infrastructure virtualisée VMware",
-      "description": "Mise en place d'une infrastructure virtualisée composée de trois hôtes ESXi, administrés avec vCenter et utilisant vSAN pour le stockage distribué.",
+      "description": "Conception et déploiement d'une infrastructure hyperconvergée composée de trois hôtes ESXi, administrés avec vCenter et utilisant vSAN pour le stockage distribué.",
       "technologies": ["VMware", "ESXi", "vCenter", "vSAN"],
       "symbol": "VM",
       "link": "https://github.com/",
       "translations": {
         "en": {
           "title": "VMware virtual infrastructure",
-          "description": "Deployment of a virtual infrastructure with three ESXi hosts managed by vCenter and using vSAN distributed storage."
+          "description": "Design and deployment of a hyperconverged infrastructure with three ESXi hosts managed by vCenter and using vSAN distributed storage."
         }
       }
     },
@@ -56,7 +57,7 @@
       "translations": {
         "en": {
           "title": "Kubernetes cluster deployment",
-          "description": "Installation of a Kubernetes cluster with one control-plane node and two workers for container orchestration."
+          "description": "Installation and configuration of a Kubernetes cluster with one control-plane node and two workers for container orchestration."
         }
       }
     },
@@ -90,8 +91,36 @@
     },
 
     {
+      "title": "Supervision réseau avec Nagios",
+      "description": "Conception d'un tableau de bord pour la supervision réseau et développement d'une interface de supervision système à l'Hôpital Hedi Chaker de Sfax.",
+      "technologies": ["Nagios", "SNMP", "GNS3"],
+      "symbol": "NMS",
+      "link": "https://github.com/",
+      "translations": {
+        "en": {
+          "title": "Network monitoring with Nagios",
+          "description": "Design of a network monitoring dashboard and development of a system monitoring interface at Hedi Chaker Hospital in Sfax."
+        }
+      }
+    },
+
+    {
+      "title": "Application de gestion des agents",
+      "description": "Développement d'une application de gestion des agents lors de mon expérience chez Tunisie Telecom à Gabès.",
+      "technologies": ["PHP", "MySQL"],
+      "symbol": "APP",
+      "link": "https://github.com/",
+      "translations": {
+        "en": {
+          "title": "Staff management application",
+          "description": "Development of a staff management application during my experience at Tunisie Telecom in Gabès."
+        }
+      }
+    },
+
+    {
       "title": "Déploiement du portfolio avec Ansible",
-      "description": "Déploiement automatique d'un portfolio hébergé sur GitHub sur deux serveurs web Linux avec Ansible, Nginx et des templates Jinja2.",
+      "description": "Déploiement automatisé d'un portfolio hébergé sur GitHub sur deux serveurs web Linux avec Ansible, Nginx et des templates Jinja2.",
       "technologies": ["Ansible", "Nginx", "Git", "Jinja2", "Linux"],
       "symbol": "IAC",
       "link": "https://github.com/",
@@ -119,7 +148,7 @@
 
     {
       "title": "Administration Linux avec SSH et SCP",
-      "description": "Administration sécurisée d'un serveur Linux à distance, authentification par clé SSH, gestion des utilisateurs, des permissions et sauvegarde des fichiers.",
+      "description": "Administration sécurisée d'un serveur Linux à distance, configuration de l'authentification par clé SSH, gestion des utilisateurs, des permissions et sauvegarde des fichiers.",
       "technologies": ["Linux", "SSH", "SCP", "Bash"],
       "symbol": "SSH",
       "link": "https://github.com/",
@@ -146,20 +175,6 @@
     },
 
     {
-      "title": "Supervision réseau avec Nagios",
-      "description": "Supervision des équipements réseau et des services informatiques dans un environnement hospitalier.",
-      "technologies": ["Nagios", "SNMP", "GNS3", "Linux"],
-      "symbol": "NMS",
-      "link": "https://github.com/",
-      "translations": {
-        "en": {
-          "title": "Network monitoring with Nagios",
-          "description": "Monitoring network devices and IT services in a hospital environment."
-        }
-      }
-    },
-
-    {
       "title": "Générateur de playbooks Ansible",
       "description": "Génération automatique de playbooks Ansible à partir de variables YAML en utilisant Python et Jinja2.",
       "technologies": ["Python", "Ansible", "Jinja2", "YAML"],
@@ -175,7 +190,7 @@
 
     {
       "title": "Dashboard système",
-      "description": "Interface de supervision permettant de visualiser les informations et les indicateurs système.",
+      "description": "Une interface de supervision synthétique pour visualiser des informations et des indicateurs système.",
       "technologies": ["HTML", "CSS", "JavaScript"],
       "symbol": "SYS",
       "link": "https://github.com/",
@@ -185,20 +200,9 @@
           "description": "A monitoring interface for visualizing system information and metrics."
         }
       }
-    },
-
-    {
-      "title": "Site vitrine futuriste",
-      "description": "Création d'un site web moderne et responsive au design interactif.",
-      "technologies": ["HTML", "CSS", "JavaScript"],
-      "symbol": "WEB",
-      "link": "https://github.com/",
-      "translations": {
-        "en": {
-          "title": "Futuristic showcase website",
-          "description": "Creation of a modern responsive website with an interactive design."
-        }
+    
       }
-    }
+    
+
   ]
 }

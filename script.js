@@ -5,99 +5,113 @@ let currentLanguage =
     ? "en"
     : "fr";
 
-
-// Traductions du portfolio
-
 const translations = {
 
   fr: {
+
     home: "Accueil",
     about: "À propos",
     projects: "Projets",
     contact: "Contact",
 
-    hero: 'Administratrice Systèmes & <span class="gradient-text">DevOps.</span>',
+    hero: 'Administratrice Systèmes, Réseaux & <span class="gradient-text">Cloud Computing.</span>',
 
-    available: "À la recherche d'un stage",
+    available: "Disponible pour projets",
+
     explore: "Explorer mes projets",
     contactMe: "Me contacter",
     projectCount: "Projets réalisés",
     technologies: "Technologies",
     curiosity: "Curiosité",
+
     aboutKicker: "À PROPOS",
 
-    aboutHeading: 'Administrer. <span class="gradient-text">Automatiser.</span><br>Innover.',
+    aboutHeading: 'Construire. <span class="gradient-text">Innover.</span><br>Automatiser.',
 
     stack: "STACK TECHNIQUE",
     skills: "Mes compétences",
     achievements: "RÉALISATIONS",
 
-    projectsHeading: 'Mes <span class="gradient-text">projets</span>',
+    projectsHeading: 'Projets <span class="gradient-text">sélectionnés</span>',
 
     work: "Une sélection de mon travail",
 
-    contactHeading: 'Une opportunité ?<br><span class="gradient-text">Parlons-en.</span>',
+    contactHeading: 'Un projet en tête ?<br><span class="gradient-text">Parlons-en.</span>',
 
     emailForm: "✉ Envoyer un e-mail",
     emailHint: "Indiquez votre nom, votre e-mail et votre message.",
+
     smsForm: "☏ Envoyer un SMS",
+
     name: "Nom",
     email: "E-mail",
     message: "Message",
+
     sendSMS: "Envoyer par SMS",
     viewProject: "Voir le projet ↗",
+
     loading: "Chargement des projets...",
     error: "Impossible de charger les projets.",
+
     backTop: "Retour en haut ↑",
     theme: "Mode clair"
+
   },
 
   en: {
+
     home: "Home",
     about: "About",
     projects: "Projects",
     contact: "Contact",
 
-    hero: 'Systems & <span class="gradient-text">DevOps Administrator.</span>',
+    hero: 'Systems, Networks & <span class="gradient-text">Cloud Computing.</span>',
 
-    available: "Looking for an internship",
+    available: "Available for projects",
+
     explore: "Explore my projects",
     contactMe: "Contact me",
     projectCount: "Completed projects",
     technologies: "Technologies",
     curiosity: "Curiosity",
+
     aboutKicker: "ABOUT ME",
 
-    aboutHeading: 'Manage. <span class="gradient-text">Automate.</span><br>Innovate.',
+    aboutHeading: 'Build. <span class="gradient-text">Innovate.</span><br>Automate.',
 
     stack: "TECH STACK",
     skills: "My skills",
     achievements: "ACHIEVEMENTS",
 
-    projectsHeading: 'My <span class="gradient-text">projects</span>',
+    projectsHeading: 'Selected <span class="gradient-text">projects</span>',
 
     work: "A selection of my work",
 
-    contactHeading: 'An opportunity?<br><span class="gradient-text">Let’s talk.</span>',
+    contactHeading: 'Have a project in mind?<br><span class="gradient-text">Let’s talk.</span>',
 
     emailForm: "✉ Send an email",
     emailHint: "Enter your name, email and message.",
+
     smsForm: "☏ Send an SMS",
+
     name: "Name",
     email: "Email",
     message: "Message",
+
     sendSMS: "Send by SMS",
     viewProject: "View project ↗",
+
     loading: "Loading projects...",
     error: "Unable to load projects.",
+
     backTop: "Back to top ↑",
     theme: "Light mode"
+
   }
 
 };
 
 
-// Charger les données depuis data.json
 
 async function loadPortfolio() {
 
@@ -127,9 +141,6 @@ async function loadPortfolio() {
     document.getElementById("skill-count").textContent =
       String(data.skills.length).padStart(2, "0");
 
-
-    // Afficher les technologies
-
     const tags = document.getElementById("skill-tags");
 
     tags.innerHTML = data.skills.map(skill => `
@@ -137,9 +148,6 @@ async function loadPortfolio() {
       <span>${escapeHTML(skill.name)}</span>
 
     `).join("");
-
-
-    // Afficher les barres de compétences
 
     const skillsList =
       document.getElementById("skills-list");
@@ -189,8 +197,11 @@ async function loadPortfolio() {
 function translateItem(item) {
 
   return {
+
     ...item,
+
     ...(item.translations?.[currentLanguage] || {})
+
   };
 
 }
@@ -210,10 +221,6 @@ function displayProjects() {
 
       const project = translateItem(item);
 
-      const validLink =
-        /^https?:\/\//i.test(project.link || "") &&
-        !/^https?:\/\/github\.com\/?$/i.test(project.link);
-
       return `
 
         <article class="project-card">
@@ -221,7 +228,9 @@ function displayProjects() {
           <div class="project-image">
 
             <span class="image-code">
-              ${escapeHTML(project.symbol)}
+
+              ${escapeHTML(project.symbol || "&lt;/&gt;")}
+
             </span>
 
           </div>
@@ -242,18 +251,14 @@ function displayProjects() {
 
               </div>
 
-              ${validLink ? `
+              <a class="project-link"
+                 href="${safeURL(project.link)}"
+                 target="_blank"
+                 rel="noopener noreferrer">
 
-                <a class="project-link"
-                   href="${safeURL(project.link)}"
-                   target="_blank"
-                   rel="noopener noreferrer">
+                ${translations[currentLanguage].viewProject}
 
-                  ${translations[currentLanguage].viewProject}
-
-                </a>
-
-              ` : ""}
+              </a>
 
             </div>
 
@@ -365,11 +370,13 @@ themeToggle.addEventListener("change", applyTheme);
 function escapeHTML(value) {
 
   return String(value).replace(/[&<>"']/g, char => ({
+
     "&": "&amp;",
     "<": "&lt;",
     ">": "&gt;",
     '"': "&quot;",
     "'": "&#39;"
+
   }[char]));
 
 }
