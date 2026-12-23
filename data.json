@@ -29,7 +29,7 @@
     { "name": "TCP/IP & VLAN", "level": 85 },
     { "name": "Prometheus & Grafana", "level": 75 },
     { "name": "Git & GitHub", "level": 80 },
-    { "name": "HTML & CSS", "level": 95 }
+    { "name": "HTML & CSS", "level": 75 }
   ],
 
   "projects": [
